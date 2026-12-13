@@ -1,6 +1,6 @@
 # Verify your integration
 
-Run from the root after `npm ci`. For database-backed checks set `DATABASE_URL` and `ISSUER_DATABASE_URL` to two distinct **disposable** PostgreSQL databases as in [Getting started](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started). Use fresh databases between suites to avoid prior OTPs and rate limits.
+Run from the root after `npm ci`. For database-backed checks set `DATABASE_URL` and `ISSUER_DATABASE_URL` to two distinct **disposable** PostgreSQL databases as in [Local Development & Mock Testing](https://github.com/CoinCeylon/Vouch/wiki/Local-Development-and-Mock-Testing). Use fresh databases between suites to avoid prior OTPs and rate limits.
 
 ```bash
 npm run build

@@ -1,6 +1,6 @@
 # Deliver a code and issue a credential
 
-The [working issuer](https://github.com/CoinCeylon/Vouch/blob/main/apps/demo/src/issuer.js) uses a local inbox. For a partner integration keep challenge handling and replace delivery. The factory below is an **adapter example**. Supply your configured mail and SMS clients with asynchronous `send` methods. The [local walkthrough](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started) is the runnable alternative without those clients.
+The [working issuer](https://github.com/CoinCeylon/Vouch/blob/main/apps/demo/src/issuer.js) uses a local inbox. For a partner integration keep challenge handling and replace delivery. The factory below is an **adapter example**. Supply your configured mail and SMS clients with asynchronous `send` methods. The [Local Development & Mock Testing](https://github.com/CoinCeylon/Vouch/wiki/Local-Development-and-Mock-Testing) is the runnable alternative without those clients.
 
 ```js
 import { createIssuer, openIssuerDatabase, startIssuerCleanup } from '@vouch/issuer'

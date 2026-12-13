@@ -6,7 +6,7 @@ Use JSON and the configured Host. Browser requests must come from the configured
 
 ### POST /v1/challenges
 
-Run against the local fixture service. The example commitment is synthetic and usable for the HTTP walkthrough only. Use a wallet-generated commitment for a proof.
+Start the fixture service using [Local Development & Mock Testing](https://github.com/CoinCeylon/Vouch/wiki/Local-Development-and-Mock-Testing) before running these requests. The example commitment is synthetic and usable for the HTTP walkthrough only. Use a wallet-generated commitment for a proof.
 
 ```bash
 curl --fail-with-body --resolve issuer.localhost:3004:127.0.0.1 \

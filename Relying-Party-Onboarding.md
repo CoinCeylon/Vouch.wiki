@@ -1,6 +1,6 @@
 # Register a relying party
 
-For a first run, [use the preconfigured clients](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started). For your own server, arrange registration with the SSO operator. The following example assumes you run the [Preprod stack](https://github.com/CoinCeylon/Vouch/wiki/Issuer-Onboarding) locally.
+For a first run, [use the preconfigured Docker app](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started). For your own server, arrange registration with the SSO operator. The following example assumes you run the [Preprod stack](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started) locally.
 
 ### Operator steps
 

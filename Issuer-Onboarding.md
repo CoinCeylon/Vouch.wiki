@@ -1,6 +1,6 @@
 # Become a credential issuer
 
-The issuer checks the destination and signs a short-lived credential. It does not receive the SSO account or the relying party's client secret. To try the protocol without deploying a contract, start with [Getting started](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started).
+The issuer checks the destination and signs a short-lived credential. It does not receive the SSO account or the relying party's client secret. For a local example without deployment keys, use [Local Development & Mock Testing](https://github.com/CoinCeylon/Vouch/wiki/Local-Development-and-Mock-Testing).
 
 ### Agree on trust before sending codes
 
@@ -10,23 +10,7 @@ The issuer checks the destination and signs a short-lived credential. It does no
 
 ### Run the existing Preprod stack
 
-Use Node 22.12+, Docker Compose 2.23+, at least 20 GB free, and Compact 0.37.0. From the repository root, install dependencies and build the proof assets.
-
-```bash
-npm ci
-(cd contracts && npm ci && npm run compile:s7a)
-npm run stack:init
-```
-
-Use the P6 section of [the environment template](https://github.com/CoinCeylon/Vouch/blob/main/.env.example) to prepare a private local configuration. The operator supplies `BLOCKFROST_PROJECT_ID` for Preprod and matching `VOUCH_ISSUER_SK_EMAIL` and `VOUCH_ISSUER_SK_SMS`. Hosted proving also requires `VOUCH_SPONSOR_SEED`, `VOUCH_SPONSOR_STATE_PASSWORD` and a funded test wallet. Initialization alone cannot supply those credentials. For local proving use Lace on Preprod with test DUST and a local proof server.
-
-```bash
-npm run stack:preflight
-npm run stack:up
-npm run stack:check
-```
-
-For the Lace path append `-- --no-relay` to the preflight and startup commands. Open `http://localhost:3001`. Expect the requested verification only after finalization. The stack simulates message delivery.
+Follow [Getting Started](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started) for prerequisites, contract compilation, issuer key configuration, Docker startup and verification. Confirm the standard email and phone routes work before adding another issuer.
 
 ### Add the independent domain issuer
 

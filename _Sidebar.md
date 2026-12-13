@@ -21,4 +21,8 @@
 - [Credentials and Proofs](https://github.com/CoinCeylon/Vouch/wiki/Credentials-and-Proofs)
 - [Architecture and Privacy](https://github.com/CoinCeylon/Vouch/wiki/Architecture-and-Privacy)
 - [Code Samples](https://github.com/CoinCeylon/Vouch/wiki/Code-Samples)
+
+**Development and testing**
+
+- [Local Development & Mock Testing](https://github.com/CoinCeylon/Vouch/wiki/Local-Development-and-Mock-Testing)
 - [Testing and Troubleshooting](https://github.com/CoinCeylon/Vouch/wiki/Testing-and-Troubleshooting)
