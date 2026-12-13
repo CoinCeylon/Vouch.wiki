@@ -1,5 +1,7 @@
 # Verify your integration
 
+**Windows setup** · [Windows 11 with WSL2](https://github.com/CoinCeylon/Vouch/wiki/Windows-WSL2)
+
 Run from the root after `npm ci`. For database-backed checks set `DATABASE_URL` and `ISSUER_DATABASE_URL` to two distinct **disposable** PostgreSQL databases as in [Local Development & Mock Testing](https://github.com/CoinCeylon/Vouch/wiki/Local-Development-and-Mock-Testing). Use fresh databases between suites to avoid prior OTPs and rate limits.
 
 ```bash

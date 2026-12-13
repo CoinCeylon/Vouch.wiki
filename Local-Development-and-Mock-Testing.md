@@ -1,5 +1,7 @@
 # Local Development & Mock Testing
 
+**Windows setup** · [Windows 11 with WSL2](https://github.com/CoinCeylon/Vouch/wiki/Windows-WSL2)
+
 Use `npm run contact-demo` for real passkey, OpenID Connect and OTP flows with simulated delivery, wallet, signing, proving and receipt checks. No Midnight transaction is submitted. To run the full product, follow [Getting Started](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started). If the Docker stack is running, stop it first with `npm run stack:down`.
 
 You need Node.js 22.12 or newer in the 22.x line, npm, Docker and a Chromium browser with a passkey authenticator. Use a fresh checkout and leave ports 3000–3005 and 55473 free. No chain credentials are needed.

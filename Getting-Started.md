@@ -1,5 +1,7 @@
 # Run Vouch on Midnight Preprod
 
+**Windows setup** · [Windows 11 with WSL2](https://github.com/CoinCeylon/Vouch/wiki/Windows-WSL2)
+
 Start the full Docker stack, sign in with a passkey and verify an email using a real zero-knowledge proof on **Midnight Preprod**. Email and SMS delivery are simulated. The issuer signs a real credential and the app receives a verified result only after the matching receipt finalizes.
 
 **No Preprod credentials yet?** Use [Local Development & Mock Testing](https://github.com/CoinCeylon/Vouch/wiki/Local-Development-and-Mock-Testing) to exercise the SDK, passkeys and OTP flow without submitting a proof.

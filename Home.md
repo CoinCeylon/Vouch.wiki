@@ -1,5 +1,7 @@
 # Verify, don't collect.
 
+**Windows setup** · [Windows 11 with WSL2](https://github.com/CoinCeylon/Vouch/wiki/Windows-WSL2)
+
 A book club wants to check that a member controls a phone before accepting an RSVP. With Vouch the club receives an app-specific account ID and a verified result. The number stays out of the club's sign-in response.
 
 **[Get started with Docker on Midnight Preprod](https://github.com/CoinCeylon/Vouch/wiki/Getting-Started)** · [How it works](https://github.com/CoinCeylon/Vouch/wiki/Core-Concepts) · [Source](https://github.com/CoinCeylon/Vouch)
